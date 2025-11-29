@@ -1,0 +1,19 @@
+{
+  "name": "belajar-nodejs-unitest-module",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "devDependencies": {
+    "@babel/plugin-transform-runtime": "^7.28.5",
+    "@babel/preset-env": "^7.17.12",
+    "babel-jest": "^28.1.0",
+    "jest": "^28.1.3"
+  }
+}
